@@ -1,0 +1,62 @@
+{
+  "noise": {
+    "url": "https://www.gonoise.com",
+    "markdown_content": "",
+    "success": false,
+    "scraped_at": "2026-07-08T10:10:56.487181Z"
+  },
+  "mivi": {
+    "url": "https://www.mivi.in",
+    "markdown_content": "",
+    "success": false,
+    "scraped_at": "2026-07-08T10:10:56.487181Z"
+  },
+  "boult_audio": {
+    "url": "https://www.boultaudio.com",
+    "markdown_content": "",
+    "success": false,
+    "scraped_at": "2026-07-08T10:10:56.487181Z"
+  },
+  "zebronics": {
+    "url": "https://zebronics.com",
+    "markdown_content": "",
+    "success": false,
+    "scraped_at": "2026-07-08T10:10:56.487181Z"
+  },
+  "ptron": {
+    "url": "https://ptron.in",
+    "markdown_content": "",
+    "success": false,
+    "scraped_at": "2026-07-08T10:10:56.487181Z"
+  },
+  "hammer": {
+    "url": "https://hammeronline.in",
+    "markdown_content": "",
+    "success": false,
+    "scraped_at": "2026-07-08T10:10:56.487181Z"
+  },
+  "fire_boltt": {
+    "url": "https://www.fireboltt.com",
+    "markdown_content": "",
+    "success": false,
+    "scraped_at": "2026-07-08T10:10:56.487181Z"
+  },
+  "realme_audio": {
+    "url": "https://www.realme.com/in",
+    "markdown_content": "",
+    "success": false,
+    "scraped_at": "2026-07-08T10:10:56.487181Z"
+  },
+  "fastrack_smart": {
+    "url": "https://www.fastrack.in",
+    "markdown_content": "",
+    "success": false,
+    "scraped_at": "2026-07-08T10:10:56.487181Z"
+  },
+  "crossbeats": {
+    "url": "https://crossbeats.com",
+    "markdown_content": "",
+    "success": false,
+    "scraped_at": "2026-07-08T10:10:56.487181Z"
+  }
+}

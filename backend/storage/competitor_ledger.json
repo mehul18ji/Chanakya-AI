@@ -1,0 +1,402 @@
+{
+  "noise": {
+    "brand_id": "noise",
+    "brand_display_name": "Noise",
+    "website_url": "https://www.gonoise.com",
+    "social_links": {
+      "instagram": "https://instagram.com/go_noise",
+      "linkedin": "https://linkedin.com/company/gonoise"
+    },
+    "historical_states": {
+      "t_minus_30_days": {
+        "pricing": { "colorfit_pro_smartwatch": 2499, "buds_vs102_anc": 1999, "three_pin_smart_ring": 3999 },
+        "ad_hooks": ["Upgrade your lifestyle with India's no.1 wearable", "Track your vitals with metallic premium aesthetics"],
+        "sentiment_score": 7.8,
+        "app_store_rating": 4.1,
+        "hiring_trends": ["Hiring 14 Offline Retail Store Operations Leads", "Hiring 3 Regional Distribution Managers"],
+        "core_marketing_channel": "Instagram Influencer Whitelisting",
+        "product_launches": ["ColorFit Ultra 3 Premium edition"],
+        "customer_complaints": ["Slow bluetooth pairing on budget models", "Smart ring sizing kit shipping delay"]
+      },
+      "current_state": {
+        "pricing": { "colorfit_pro_smartwatch": 1699, "buds_vs102_anc": 1199, "three_pin_smart_ring": 2999 },
+        "ad_hooks": ["Massive 48-Hour Inventory Liquidation - Up to 60% Off!", "Lowest price drop in history, grab yours now"],
+        "sentiment_score": 5.9,
+        "app_store_rating": 3.3,
+        "hiring_trends": ["All offline retail expansion job listings frozen.", "Hiring 2 Corporate Debt Restructuring Analysts"],
+        "core_marketing_channel": "Aggressive Meta Performance Ads",
+        "product_launches": ["None - Inventory clearance priority"],
+        "customer_complaints": [
+          "Recent firmware update v2.1 completely bricked the smartwatch step-counter sensors.",
+          "Customer support chat response time spiked from 2 hours to 5 days following support team optimization."
+        ],
+        "recent_vulnerabilities": [
+          "Aggressive price slashes imply massive inventory overstock and severe cash-flow constriction.",
+          "Widespread consumer anger on Twitter regarding sensor inaccuracy after the recent software patch.",
+          "Abrupt shift away from offline retail indicates a retreat back to margin-protective digital channels."
+        ],
+        "simulated_website_copy": "# Noise | India's No.1 Wearable Brand\nExplore premium smartwatches, wireless earbuds, and audio gear built for your lifestyle. Up to 60% off during the 48-Hour Inventory Liquidation sale going on live right now. Grab yours before stock runs out!"
+      }
+    }
+  },
+  "mivi": {
+    "brand_id": "mivi",
+    "brand_display_name": "Mivi",
+    "website_url": "https://www.mivi.in",
+    "social_links": {
+      "instagram": "https://instagram.com/mivi",
+      "linkedin": "https://linkedin.com/company/mivi-audio"
+    },
+    "historical_states": {
+      "t_minus_30_days": {
+        "pricing": { "fort_soundbar_200w": 4499, "duopods_k7_earbuds": 1199, "roam_2_speaker": 999 },
+        "ad_hooks": ["Truly Made in India - Engineered from scratch locally", "Unmatched cinematic heavy bass for Indian homes"],
+        "sentiment_score": 6.9,
+        "app_store_rating": 3.9,
+        "hiring_trends": ["Hiring 12 Assembly Line Engineers for Hyderabad Plant"],
+        "core_marketing_channel": "YouTube Technology Reviewer Networks",
+        "product_launches": ["Fort S100 Home Theater system"],
+        "customer_complaints": ["Slight audio lag when gaming", "Soundbar remote feels lightweight"]
+      },
+      "current_state": {
+        "pricing": { "fort_soundbar_200w": 3499, "duopods_k7_earbuds": 1399, "roam_2_speaker": 999 },
+        "ad_hooks": ["Experience theater audio at home with pure component engineering", "Introducing the High-Fidelity Pro Series"],
+        "sentiment_score": 7.5,
+        "app_store_rating": 4.2,
+        "hiring_trends": ["Hiring 5 Audio DSP Software Specialists", "Hiring 2 Dolby Integration Architects"],
+        "core_marketing_channel": "Co-Branded Marketplace Affiliate Banners",
+        "product_launches": ["Fort Pro Cinematic Surround Series"],
+        "customer_complaints": [
+          "Massive order delivery bottlenecks - products stuck in regional fulfillment centers for 2 weeks.",
+          "The plastic casing on the entry-level duopods feels visibly cheaper and flimsier than previous batches."
+        ],
+        "recent_vulnerabilities": [
+          "Global chipset supply chain shortages have forced the use of cheaper raw materials on sub-1000 models.",
+          "Severe logistical shipping gridlock is alienating early pre-order buyers of their premium audio line.",
+          "Soundbar margins are being heavily cannibalized by competitor discount matching strategies."
+        ],
+        "simulated_website_copy": "# Mivi Audio | Truly Made in India\nWelcome to pure audio component engineering. Discover our cinematic Fort soundbars with 200W heavy bass and the all-new high-fidelity Duopods Pro Series. Engineered from scratch locally for Indian homes."
+      }
+    }
+  },
+  "boult_audio": {
+    "brand_id": "boult_audio",
+    "brand_display_name": "Boult Audio",
+    "website_url": "https://www.boultaudio.com",
+    "social_links": {
+      "instagram": "https://instagram.com/boultaudio",
+      "linkedin": "https://linkedin.com/company/boult-audio"
+    },
+    "historical_states": {
+      "t_minus_30_days": {
+        "pricing": { "fx_pro_gaming_buds": 1599, "curve_neckband": 899, "drift_smartwatch": 1999 },
+        "ad_hooks": ["Ultra low-latency gaming mode activated", "Battery performance that outlasts your week"],
+        "sentiment_score": 7.3,
+        "app_store_rating": 4.0,
+        "hiring_trends": ["Hiring 4 Digital Performance Marketers"],
+        "core_marketing_channel": "Meta Paid Catalog Ads",
+        "product_launches": ["Striker Smartwatch Series"],
+        "customer_complaints": ["Earbud case hinges scratch easily", "App pairing takes multiple attempts"]
+      },
+      "current_state": {
+        "pricing": { "fx_pro_gaming_buds": 1199, "curve_neckband": 599, "drift_smartwatch": 1499 },
+        "ad_hooks": ["Zero Latency Gaming - Hear the enemy before you see them", "Massive Festive Blowout - Prices dropped by 50%"],
+        "sentiment_score": 6.2,
+        "app_store_rating": 3.5,
+        "hiring_trends": ["Hiring 8 Brand Ambassador Influencer Leads", "Hiring 1 Esport Community Event Coordinator"],
+        "core_marketing_channel": "High-velocity celebrity-led video ads",
+        "product_launches": ["Z40 Ultra Special Edition"],
+        "customer_complaints": [
+          "Activating 'Combat Low Latency Mode' drains the entire earbud battery charge in under 45 minutes.",
+          "Heavy over-reliance on permanent discount structures has completely stripped the premium feeling from the brand."
+        ],
+        "recent_vulnerabilities": [
+          "Severe technical constraint identified: Low latency processor component draws unsustainably high current, bricking battery life.",
+          "Heavy reliance on deep promotional discount margins prevents the brand from safely launching high-margin premium models.",
+          "Customer churn is highly elevated because consumers view the hardware as an easily replaceable commodity product."
+        ],
+        "simulated_website_copy": "# Boult Audio | Activate Combat Mode\nUnleash ultra low-latency gaming with premium Z40 Ultra Special Edition earbuds. Experience zero-latency tracking, massive battery life built for a week, and crystal clear call audio. Festive blowout pricing live now!"
+      }
+    }
+  },
+  "zebronics": {
+    "brand_id": "zebronics",
+    "brand_display_name": "Zebronics",
+    "website_url": "https://zebronics.com",
+    "social_links": {
+      "instagram": "https://instagram.com/zebronics",
+      "linkedin": "https://linkedin.com/company/zebronics"
+    },
+    "historical_states": {
+      "t_minus_30_days": {
+        "pricing": { "zeb_juke_bar_9580C": 37999, "zeb_duke_pro_anc": 8099, "zeb_party_fyre_600": 27999 },
+        "ad_hooks": ["Premium Dolby Atmos Theater at Home", "Unleash the audiophile within you"],
+        "sentiment_score": 6.8,
+        "app_store_rating": 3.7,
+        "hiring_trends": ["Hiring 5 Premium Audio Sales Consultants", "Hiring 2 Corporate B2B Account Executives"],
+        "core_marketing_channel": "High-end Electronic Retailers & Malls",
+        "product_launches": ["Zeb Juke Bar 9580C Dolby Atmos Edition"],
+        "customer_complaints": ["Premium soundbars have complex setup processes", "Remote control feels cheap for a 30K INR system"]
+      },
+      "current_state": {
+        "pricing": { "zeb_juke_bar_9580C": 28999, "zeb_duke_pro_anc": 5499, "zeb_party_fyre_600": 19999 },
+        "ad_hooks": ["Upgrade your TV audio instantly - Massive Price Drop", "Flagship audio now affordable"],
+        "sentiment_score": 6.1,
+        "app_store_rating": 3.4,
+        "hiring_trends": ["Premium audio consultant roles paused.", "Hiring 3 E-commerce Liquidator Specialists"],
+        "core_marketing_channel": "Amazon/Flipkart Flash Sales",
+        "product_launches": ["None - Repackaging older models"],
+        "customer_complaints": [
+          "Customers who paid full MSRP last month are furious about the sudden 9000 INR price slash.",
+          "Wireless subwoofer disconnects randomly during intense movie scenes."
+        ],
+        "recent_vulnerabilities": [
+          "Attempted push into the premium $400+ market failed; budget brand perception prevents them from competing with Sony/JBL.",
+          "Severe inventory buildup of high-ticket items forcing margin-destroying clearance sales.",
+          "Offline retail partners are returning unsold premium stock, forcing a retreat back to aggressive online discounting."
+        ],
+        "simulated_website_copy": "# Zebronics | Always Ahead Premium Audio\nTransform your home theater experience with the flagship Zeb Juke Bar 9580C Dolby Atmos cinematic surround system. High-ticket theater sound repackaged into elegant, affordable home soundscapes."
+      }
+    }
+  },
+  "ptron": {
+    "brand_id": "ptron",
+    "brand_display_name": "pTron",
+    "website_url": "https://ptron.in",
+    "social_links": {
+      "instagram": "https://instagram.com/ptronindia",
+      "linkedin": "https://linkedin.com/company/ptron-india"
+    },
+    "historical_states": {
+      "t_minus_30_days": {
+        "pricing": { "playbuds_1_pro": 2699, "reflect_ace_smartwatch": 2499, "bassbuds_wave": 1299 },
+        "ad_hooks": ["The ultimate budget gaming TWS", "A premium smartwatch under 2500"],
+        "sentiment_score": 6.5,
+        "app_store_rating": 3.6,
+        "hiring_trends": ["Hiring 8 Junior Supply Chain Coordinators"],
+        "core_marketing_channel": "Micro-influencer Tech YouTube Shorts",
+        "product_launches": ["Reflect Ace Smartwatch Series"],
+        "customer_complaints": ["Earbuds feel very light and plasticky", "Watch screen brightness is low in sunlight"]
+      },
+      "current_state": {
+        "pricing": { "playbuds_1_pro": 1899, "reflect_ace_smartwatch": 1499, "bassbuds_wave": 999 },
+        "ad_hooks": ["India's Most Affordable Tech - Under 999!", "Clearance Blowout: Grab the Reflect Ace Now"],
+        "sentiment_score": 5.4,
+        "app_store_rating": 2.9,
+        "hiring_trends": ["Hiring 12 Customer Support Agents (BPO outsourced)", "Hiring 1 Quality Assurance Lead"],
+        "core_marketing_channel": "Deep-discount coupon aggregators",
+        "product_launches": ["None"],
+        "customer_complaints": [
+          "Bassbuds Wave battery completely dies after 6 weeks of use.",
+          "Smartwatch heart-rate monitor shows a pulse when attached to a wooden table."
+        ],
+        "recent_vulnerabilities": [
+          "Absolute bottom-of-the-barrel pricing strategy has eliminated all budget for basic quality control.",
+          "Return rates have skyrocketed due to catastrophic battery degradation on sub-1000 INR products.",
+          "Brand equity is completely tied to 'cheap' rather than 'value', making any future premium products impossible to sell."
+        ],
+        "simulated_website_copy": "# pTron India | Most Affordable Daily Tech\nGet India's most value-driven electronic gear under 999 INR. Explore budget-friendly Playbuds gaming series and our latest Reflect Ace smartwatches. High features, minimal cost, instant delivery."
+      }
+    }
+  },
+  "hammer": {
+    "brand_id": "hammer",
+    "brand_display_name": "Hammer",
+    "website_url": "https://hammeronline.in",
+    "social_links": {
+      "instagram": "https://instagram.com/hammerlifestyle",
+      "linkedin": "https://linkedin.com/company/hammer-lifestyle"
+    },
+    "historical_states": {
+      "t_minus_30_days": {
+        "pricing": { "active_2_0_smartwatch": 2999, "ultra_pods_tws": 999, "fit_plus_watch": 3499 },
+        "ad_hooks": ["Join the Lifestyle Revolution", "As seen on Shark Tank India - The ultimate calling watch"],
+        "sentiment_score": 7.6,
+        "app_store_rating": 4.3,
+        "hiring_trends": ["Hiring 6 Social Media Content Creators", "Hiring 2 Celebrity Partnership Managers"],
+        "core_marketing_channel": "Lifestyle Instagram Reels & Celebrity Endorsements",
+        "product_launches": ["Active 3.0 Pre-Orders"],
+        "customer_complaints": ["Watch faces take too long to download", "App synchronization requires constant resetting"]
+      },
+      "current_state": {
+        "pricing": { "active_2_0_smartwatch": 1999, "ultra_pods_tws": 599, "fit_plus_watch": 2199 },
+        "ad_hooks": ["Massive Combo Sale - Buy a Watch, Get Pods Free!", "Upgrade your wrist game before stock runs out"],
+        "sentiment_score": 6.3,
+        "app_store_rating": 3.4,
+        "hiring_trends": ["Hiring 1 Crisis PR Specialist", "Hiring 3 Logistics Optimization Analysts"],
+        "core_marketing_channel": "Aggressive 'Bundle & Combo' Meta Ads",
+        "product_launches": ["Ultra Flow Electric Toothbrush Combo"],
+        "customer_complaints": [
+          "Customers realize the UI is identical to generic white-labeled Chinese smartwatches.",
+          "Bluetooth calling microphone is severely muffled, rendering it useless in traffic."
+        ],
+        "recent_vulnerabilities": [
+          "Over-reliance on influencer residual hype is fading; customers are demanding actual hardware innovation over lifestyle marketing.",
+          "Forced to bundle TWS earbuds for free just to clear out rapidly aging smartwatch inventory.",
+          "Exposed as a pure white-label aggregator, causing massive trust loss among early adopters who believed they were buying proprietary tech."
+        ],
+        "simulated_website_copy": "# Hammer Lifestyle | As Seen on Shark Tank India\nJoin the active lifestyle revolution. Check out our high-velocity lifestyle smartwatches with full Bluetooth calling, fitness tracking, and premium bundled combos. Built for premium style and high performance."
+      }
+    }
+  },
+  "fire_boltt": {
+    "brand_id": "fire_boltt",
+    "brand_display_name": "Fire-Boltt",
+    "website_url": "https://www.fireboltt.com",
+    "social_links": {
+      "instagram": "https://instagram.com/fireboltt_",
+      "linkedin": "https://linkedin.com/company/fireboltt"
+    },
+    "historical_states": {
+      "t_minus_30_days": {
+        "pricing": { "invincible_plus": 2199, "visionary_amoled": 1499, "astro_premium": 2999 },
+        "ad_hooks": ["Ignite the fire within", "1.43 inch AMOLED with 300 Sports Modes"],
+        "sentiment_score": 7.1,
+        "app_store_rating": 3.9,
+        "hiring_trends": ["Hiring 18 Performance Marketing Executives", "Hiring 5 Celebrity Onboarding Agents"],
+        "core_marketing_channel": "High-Frequency Celebrity Endorsement Ads (Cricketers & Actors)",
+        "product_launches": ["Invincible Plus", "Ninja Call Pro Max Nyluxe"],
+        "customer_complaints": ["Too many models confusing the buying decision", "Step tracker overcounts by 15%"]
+      },
+      "current_state": {
+        "pricing": { "invincible_plus": 1899, "visionary_amoled": 1199, "astro_premium": 2499 },
+        "ad_hooks": ["The Ultimate End of Season Sale", "Get India's #1 Smartwatch at never-before prices"],
+        "sentiment_score": 5.8,
+        "app_store_rating": 3.1,
+        "hiring_trends": ["Hiring 3 Liquidation Strategy Managers", "Performance marketing roles frozen"],
+        "core_marketing_channel": "Deeply Discounted Amazon Keyword Bidding",
+        "product_launches": ["None"],
+        "customer_complaints": [
+          "Customers complain that the UI on the new 'Pro' models is identical to last year's base models.",
+          "Bluetooth calling completely drops during outdoor runs due to weak internal antennas."
+        ],
+        "recent_vulnerabilities": [
+          "Extreme SKU bloat (releasing a 'new' watch every week) has completely cannibalized their own sales and confused buyers.",
+          "Heavy reliance on expensive celebrity endorsements is burning cash while product hardware quality stagnates.",
+          "Whitelabeling the same OS across 50+ models has led to massive app stability issues, driving up return rates."
+        ],
+        "simulated_website_copy": "# Fire-Boltt | India's Leading Smartwatch Portfolio\nIgnite your fitness goals with flagship 1.43 inch AMOLED wrist displays, 300+ sports tracking modes, and premium metal builds. Shop the massive End of Season sale for unbeatable smartwatch drops."
+      }
+    }
+  },
+  "realme_audio": {
+    "brand_id": "realme_audio",
+    "brand_display_name": "Realme TechLife",
+    "website_url": "https://www.realme.com/in",
+    "social_links": {
+      "instagram": "https://instagram.com/realmeindia",
+      "linkedin": "https://linkedin.com/company/realme"
+    },
+    "historical_states": {
+      "t_minus_30_days": {
+        "pricing": { "buds_air_7_pro": 7999, "buds_air_7": 5999, "techlife_buds_t200": 2699 },
+        "ad_hooks": ["Dare to Leap into Hi-Res Audio", "50dB Active Noise Cancellation"],
+        "sentiment_score": 7.9,
+        "app_store_rating": 4.5,
+        "hiring_trends": ["Hiring 6 Ecosystem Integration Developers", "Hiring 4 Audio Acoustic Engineers"],
+        "core_marketing_channel": "Smartphone Cross-Selling & Ecosystem Bundles",
+        "product_launches": ["Buds Air 7 Pro High-Res Edition"],
+        "customer_complaints": ["Realme Link app fails to sync on non-Realme Android phones", "Glossy earbud cases scratch immediately"]
+      },
+      "current_state": {
+        "pricing": { "buds_air_7_pro": 6499, "buds_air_7": 4999, "techlife_buds_t200": 1999 },
+        "ad_hooks": ["Upgrade your smartphone audio experience", "Unbeatable ANC at this price point"],
+        "sentiment_score": 6.6,
+        "app_store_rating": 3.7,
+        "hiring_trends": ["Hiring 2 iOS App Debuggers", "Hiring 1 Regional Service Center Head"],
+        "core_marketing_channel": "Targeted Push Notifications to Realme Phone Users",
+        "product_launches": ["None"],
+        "customer_complaints": [
+          "The '50dB ANC' mode severely distorts vocal frequencies during podcasts and calls.",
+          "Customers using iPhones report the companion app is entirely broken, locking them out of EQ settings."
+        ],
+        "recent_vulnerabilities": [
+          "Aggressive ecosystem lock-in is backfiring; non-Realme smartphone users are abandoning the audio line due to app incompatibility.",
+          "Premium positioning of the Buds Air 7 Pro is failing because consumers still view Realme strictly as a budget smartphone brand.",
+          "Customer service centers are heavily prioritizing smartphone repairs over TWS replacements, infuriating audio buyers."
+        ],
+        "simulated_website_copy": "# Realme TechLife | Dare to Leap Ecosystem\nExperience high-res acoustic audio with our Buds Air 7 Pro featuring custom 50dB active noise cancellation. Seamlessly syncs across your entire Android smartphone smart network ecosystem."
+      }
+    }
+  },
+  "fastrack_smart": {
+    "brand_id": "fastrack_smart",
+    "brand_display_name": "Fastrack",
+    "website_url": "https://www.fastrack.in",
+    "social_links": {
+      "instagram": "https://instagram.com/fastrackworld",
+      "linkedin": "https://linkedin.com/company/fastrack"
+    },
+    "historical_states": {
+      "t_minus_30_days": {
+        "pricing": { "revoltt_fs1_pro": 2499, "limitless_fs1": 1999, "noir_rizz_women": 3999 },
+        "ad_hooks": ["Unleash your Limitless potential", "Backed by the trust of Titan"],
+        "sentiment_score": 7.4,
+        "app_store_rating": 3.8,
+        "hiring_trends": ["Hiring 15 Titan Offline Retail Associates", "Hiring 3 Supply Chain Forecasters"],
+        "core_marketing_channel": "Titan Offline Stores & Gen-Z Targeted YouTube Ads",
+        "product_launches": ["Revoltt FS1 Pro AMOLED Edition"],
+        "customer_complaints": ["Watch bezels are too thick", "Heart rate sensor struggles during heavy sweating"]
+      },
+      "current_state": {
+        "pricing": { "revoltt_fs1_pro": 2199, "limitless_fs1": 1499, "noir_rizz_women": 3499 },
+        "ad_hooks": ["Smart style for everyday wear", "Exclusive Titan Service Network Guarantee"],
+        "sentiment_score": 6.7,
+        "app_store_rating": 3.2,
+        "hiring_trends": ["Hiring 4 Digital Transformation Leads", "Hiring 2 D2C Growth Marketers"],
+        "core_marketing_channel": "Brand-safe Mall Activations & Retail Footprint",
+        "product_launches": ["Reflex Vox 2 Digital Series"],
+        "customer_complaints": [
+          "The proprietary Fastrack OS feels incredibly slow and laggy compared to similarly priced competitors.",
+          "SingleSync Bluetooth calling frequently disconnects when the phone is in a pocket."
+        ],
+        "recent_vulnerabilities": [
+          "Desperately trying to pivot from legacy offline watch retail to digital D2C, but their marketing velocity is far too slow to compete with digital-native brands.",
+          "Relying heavily on the 'Titan Trust' halo effect rather than actually innovating on smartwatch hardware.",
+          "Software ecosystem is fundamentally broken; the companion app is highly unoptimized and drains smartphone batteries."
+        ],
+        "simulated_website_copy": "# Fastrack Smart | Backed by the Trust of Titan\nGen-Z smart style engineered for everyday wear. Connect instantly with SingleSync Bluetooth calling on our premium Revoltt series, backed by India's largest trusted offline service network footprint."
+      }
+    }
+  },
+  "crossbeats": {
+    "brand_id": "crossbeats",
+    "brand_display_name": "Crossbeats",
+    "website_url": "https://crossbeats.com",
+    "social_links": {
+      "instagram": "https://instagram.com/crossbeatsind",
+      "linkedin": "https://linkedin.com/company/crossbeats"
+    },
+    "historical_states": {
+      "t_minus_30_days": {
+        "pricing": { "nexus_pro_smartwatch": 5999, "arc_buds_ows": 4999, "roadeye_dc03_dashcam": 9999 },
+        "ad_hooks": ["India's first open-ear spatial audio", "Secure your car with true 4K vision"],
+        "sentiment_score": 7.3,
+        "app_store_rating": 3.9,
+        "hiring_trends": ["Hiring 3 IoT Expansion Leads", "Hiring 2 Dashcam Product Managers"],
+        "core_marketing_channel": "Tech Reviewer Sponsorships & Premium Lifestyle Ads",
+        "product_launches": ["Arc Buds OWS", "Lumex Cine Smart Projector"],
+        "customer_complaints": ["Dashcam companion app frequently disconnects from Wi-Fi", "Open-ear earbuds lack heavy bass"]
+      },
+      "current_state": {
+        "pricing": { "nexus_pro_smartwatch": 4699, "arc_buds_ows": 3499, "roadeye_dc03_dashcam": 8999 },
+        "ad_hooks": ["Top discount of the sale - Grab the Arc Buds", "Upgrade your tech arsenal today"],
+        "sentiment_score": 6.4,
+        "app_store_rating": 3.4,
+        "hiring_trends": ["Hiring 4 Bug Triage Specialists", "IoT expansion roles frozen"],
+        "core_marketing_channel": "Heavy Retargeting Banner Ads with 60% Off Tags",
+        "product_launches": ["None"],
+        "customer_complaints": [
+          "Massive sound leakage on the Arc Buds; people sitting next to me can hear my entire phone call.",
+          "Everest smartwatch heart rate sensors blink repeatedly without actually recording any data to the app."
+        ],
+        "recent_vulnerabilities": [
+          "Severe brand identity crisis: Aggressive diversification into projectors and dashcams has completely confused their core audio/wearable buyer base.",
+          "Drastic price cuts on 'premium' categories (Arc Buds dropping by 1500 INR in weeks) destroy all premium brand equity and train buyers to wait for sales.",
+          "Software R&D is stretched too thin across too many device types, resulting in broken app integrations across both smartwatches and dashcams."
+        ],
+        "simulated_website_copy": "# Crossbeats | Premium IoT Ecosystem and Spatial Audio\nDiscover India's first open-ear spatial audio technology with Arc Buds OWS, secure your vehicle with 4K RoadEye dashcams, or build a personal theater using Lumex cinematic smart projectors."
+      }
+    }
+  }
+}

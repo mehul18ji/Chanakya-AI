@@ -1,0 +1,18 @@
+# Secrets (CRITICAL)
+backend/credentials.env
+*.env
+.env
+
+# Python Virtual Environments
+venv/
+backend/venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+
+# IDEs
+.vscode/
